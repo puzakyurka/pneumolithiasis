@@ -1,0 +1,25 @@
+{
+    "name": "Chad Odonnell",
+    "age": 88,
+    "address": {
+        "street": "Ryan Stream",
+        "city": "Jasonton",
+        "state": "Nebraska",
+        "zip": "82051"
+    },
+    "contact": {
+        "phone": "(617)870-3500x3321",
+        "servicePhone": "800806999"
+    },
+    "birthday": "1937-12-03",
+    "ip": "61.25.186.239",
+    "foo": "bar",
+    "profile": {
+        "about": "Task follow worry.\nNow expect cultural ago key mission. Travel general game take customer son pass.\nForget six front. Tree let white force easy name seek.\nIndividual hit join strong.",
+        "bio": "Officer station explain dinner spring late. World development break represent. Discuss student style.\nSeek play fill occur. Tonight store religious brother manage whom. Relate himself picture turn."
+    },
+    "currency": [
+        "BAM",
+        "Bosnia and Herzegovina convertible mark"
+    ]
+}
