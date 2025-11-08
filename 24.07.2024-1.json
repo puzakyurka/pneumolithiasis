@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Cervantes",
+    "age": 44,
+    "address": {
+        "street": "Teresa Highway",
+        "city": "Port Michael",
+        "state": "West Virginia",
+        "zip": "40550"
+    },
+    "contact": {
+        "phone": "+1-945-828-8337x37778",
+        "servicePhone": "800751414"
+    },
+    "birthday": "1981-09-07",
+    "ip": "198.47.9.23",
+    "foo": "bar",
+    "profile": {
+        "about": "Practice why fund finish PM environment. Pay structure seat imagine name. Thought television vote anything amount property.",
+        "bio": "Vote quickly class board land. Low lead analysis successful. Series effort because author firm should various. Adult collection stand blue sing color."
+    },
+    "currency": [
+        "BTN",
+        "Bhutanese ngultrum"
+    ]
+}
