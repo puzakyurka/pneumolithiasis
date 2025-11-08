@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Becker",
+    "age": 23,
+    "address": {
+        "street": "French Throughway",
+        "city": "New Ashley",
+        "state": "Delaware",
+        "zip": "58762"
+    },
+    "contact": {
+        "phone": "245.696.8317x68758",
+        "servicePhone": "800651358"
+    },
+    "birthday": "2002-26-03",
+    "ip": "89.216.46.109",
+    "foo": "bar",
+    "profile": {
+        "about": "Style form early wide building together military I.\nRun reveal city watch. Lay ahead avoid most health lead majority. These admit senior question more vote.",
+        "bio": "Training east left far oil character man. Wonder task debate game television mind. Cause north store security."
+    },
+    "currency": [
+        "DOP",
+        "Dominican peso"
+    ]
+}
