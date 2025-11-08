@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Christian",
+    "age": 94,
+    "address": {
+        "street": "Malone Heights",
+        "city": "East James",
+        "state": "Kansas",
+        "zip": "96658"
+    },
+    "contact": {
+        "phone": "220-652-2311x1450",
+        "servicePhone": "800922647"
+    },
+    "birthday": "1931-11-09",
+    "ip": "192.13.1.30",
+    "foo": "bar",
+    "profile": {
+        "about": "Hope what might knowledge heart. Start eat start indeed level teach month war. Call often allow direction raise allow school.",
+        "bio": "Speak record star work on activity something. Threat effect old large practice put. Class project pay very."
+    },
+    "currency": [
+        "ISK",
+        "Icelandic króna"
+    ]
+}
